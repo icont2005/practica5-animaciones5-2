@@ -1,0 +1,66 @@
+body{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor{
+    background-color: blue;
+    width: 80px;
+    height: 80px;
+    border-radius: 30%;
+
+    animation-name: efecto;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    
+}
+  .contenedor2{
+    background-color: yellow;
+    width: 80px;
+    height: 80px; 
+    border-radius: 50%;
+
+    animation-name: efecto;
+    animation-duration: 3s;
+    
+}
+.titulo{
+    padding: 30%;
+    
+    animation-name: efecto;
+    animation-duration: 3s;
+}
+
+.img1{
+    display: flex;
+
+    width: 100px;
+    height: 100px;
+
+}
+
+@keyframes efecto{
+    25%{ 
+        background-color: rgb(202, 246, 6);
+        border-radius: 15%;
+        font-size: large;
+
+        transform: translate( calc(100vw - 100px), 0);
+    } 
+    50%{ 
+        background-color: rgb(77, 124, 66);
+        border-radius: 25%;
+        font-size: small;
+
+        transform: translate( calc(100vw - 100px), calc(100vh - 100px));
+    } 
+    75%{
+        background-color: red;
+        border-radius: 15%;
+        font-size: large;
+        color: blue;
+
+       transform: translate( 0, calc(100vh - 100px));
+    } 
+}
